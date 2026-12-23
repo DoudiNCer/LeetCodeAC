@@ -91,6 +91,7 @@ pub mod L2161;
 pub mod L2213;
 pub mod L2243;
 pub mod L2256;
+pub mod L2262;
 pub mod L2265;
 pub mod L2295;
 pub mod L2409;
